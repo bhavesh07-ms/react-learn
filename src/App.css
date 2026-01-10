@@ -1,0 +1,230 @@
+.app {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+}
+
+.header {
+  background: white;
+  padding: 30px 20px;
+  text-align: center;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.header h1 {
+  margin: 0;
+  color: #333;
+  font-size: 2.5em;
+}
+
+.header p {
+  margin: 10px 0 0 0;
+  color: #666;
+  font-size: 1.1em;
+}
+
+.navigation {
+  background: white;
+  padding: 20px;
+  border-bottom: 1px solid #eee;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+.nav-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  max-width: 1200px;
+  margin: 0 auto;
+  justify-content: center;
+}
+
+.nav-button {
+  padding: 10px 15px;
+  border: 2px solid #007bff;
+  background: white;
+  color: #007bff;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: all 0.3s ease;
+  font-size: 14px;
+}
+
+.nav-button:hover {
+  background: #f0f7ff;
+  transform: translateY(-2px);
+}
+
+.nav-button.active {
+  background: #007bff;
+  color: white;
+  box-shadow: 0 4px 12px rgba(0, 123, 255, 0.3);
+}
+
+.main-content {
+  max-width: 1200px;
+  margin: 30px auto;
+  padding: 20px;
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.1);
+  min-height: 70vh;
+}
+
+.concepts-guide {
+  padding: 20px;
+}
+
+.concepts-guide h2 {
+  color: #333;
+  margin-bottom: 30px;
+  border-bottom: 3px solid #007bff;
+  padding-bottom: 10px;
+}
+
+.concepts-guide h3 {
+  color: #007bff;
+  margin-top: 30px;
+  margin-bottom: 20px;
+}
+
+.intro-section {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  padding: 30px;
+  border-radius: 8px;
+  margin-bottom: 30px;
+}
+
+.intro-section p {
+  font-size: 1.1em;
+  line-height: 1.6;
+}
+
+.guide-section {
+  margin-bottom: 30px;
+}
+
+.concept-card {
+  background: #f9f9f9;
+  padding: 20px;
+  border-radius: 6px;
+  margin-bottom: 15px;
+  border-left: 4px solid #007bff;
+  transition: all 0.3s ease;
+}
+
+.concept-card:hover {
+  box-shadow: 0 4px 12px rgba(0, 123, 255, 0.2);
+  transform: translateX(5px);
+}
+
+.concept-card h4 {
+  margin: 0 0 10px 0;
+  color: #333;
+  font-size: 1.2em;
+}
+
+.concept-card p {
+  margin: 0 0 10px 0;
+  color: #666;
+}
+
+.concept-card ul {
+  margin: 0;
+  padding-left: 20px;
+  color: #666;
+}
+
+.concept-card li {
+  margin: 8px 0;
+  line-height: 1.6;
+}
+
+.guide-steps {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 20px;
+  margin-top: 20px;
+}
+
+.step {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  padding: 20px;
+  border-radius: 6px;
+  text-align: center;
+}
+
+.step h4 {
+  margin: 0 0 10px 0;
+  font-size: 1.1em;
+}
+
+.step p {
+  margin: 0;
+  font-size: 0.95em;
+  line-height: 1.5;
+}
+
+.principles {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+.principle {
+  background: white;
+  padding: 20px;
+  border: 2px solid #007bff;
+  border-radius: 6px;
+}
+
+.principle strong {
+  color: #007bff;
+  font-size: 1.1em;
+}
+
+.principle p {
+  margin: 10px 0 0 0;
+  color: #666;
+  line-height: 1.6;
+}
+
+.footer {
+  background: white;
+  padding: 20px;
+  text-align: center;
+  color: #666;
+  border-top: 1px solid #eee;
+  margin-top: 30px;
+}
+
+.footer p {
+  margin: 0;
+  font-style: italic;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .header h1 {
+    font-size: 1.8em;
+  }
+
+  .nav-buttons {
+    gap: 8px;
+  }
+
+  .nav-button {
+    padding: 8px 12px;
+    font-size: 12px;
+  }
+
+  .main-content {
+    margin: 15px;
+    padding: 15px;
+  }
+}
